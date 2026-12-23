@@ -4,7 +4,7 @@ A small physics-informed neural network (PINN) that solves the damped spring-mas
 
 I built this to learn how PINNs work and which training choices matter.
 
-![Model 8 against the exact solution](results/model8.png)
+![Model 8 against the exact solution](model8.png)
 
 ## Problem
 
