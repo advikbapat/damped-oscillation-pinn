@@ -1,0 +1,9 @@
+﻿Model,Seed 0 max error,Seed 1 max error,Seed 2 max error,Seed 3 max error
+model 1,0.102,0.10715,0.11939,0.13199
+model 2 - scaling,0.08633,0.17363,0.10468,0.09147
+model 3 - lr scheduling,0.15143,0.05899,0.17862,0.16548
+model 4 - lambda phy 1e-3,0.04144,0.05025,0.05051,0.04937
+model 5 - lambda phy 1e-2,0.04608,0.07601,0.04364,0.0295
+"model 6 - lambda phy 1e-2, training steps = 20000",0.01705,0.04336,0.03931,0.0269
+"model 7 - lambda phy 1e-3, training steps = 20000",0.0396,0.04932,0.05443,0.03877
+model 8 - model 6 with L-BFGS,0.00757,0.00937,0.00421,0.00369
